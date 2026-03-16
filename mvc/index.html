@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>MVC — Movie Watchlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>🎬 Movie Watchlist</h1>
+    <p class="arch-label">MVC <span>Model-View-Controller</span></p>
+
+    <div class="add-form">
+      <input type="text" id="titleInput" placeholder="Название фильма...">
+      <input type="text" id="genreInput" placeholder="Жанр">
+      <button id="addBtn">+ Добавить</button>
+    </div>
+
+    <div class="stats" id="stats"></div>
+    <div class="list" id="movieList"></div>
+  </div>
+
+  <script src="model.js"></script>
+  <script src="view.js"></script>
+  <script src="controller.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

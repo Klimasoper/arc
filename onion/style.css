@@ -1,0 +1,66 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0a2618;
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.app { width: 100%; max-width: 560px; }
+h1 { text-align: center; font-size: 26px; margin-bottom: 4px; }
+.arch-label { text-align: center; margin-bottom: 8px; font-size: 13px; color: #34d399; }
+.arch-label span { color: #666; margin-left: 6px; }
+
+.layers {
+  text-align: center; margin-bottom: 24px; font-size: 11px; color: #555;
+}
+.layers span { background: #0d3320; padding: 3px 10px; border-radius: 8px; margin: 0 2px; }
+
+.add-form { display: flex; gap: 8px; margin-bottom: 24px; }
+.add-form input {
+  flex: 1; padding: 10px 14px; border: 1px solid #1a4d33;
+  border-radius: 8px; background: #0d3320; color: #e0e0e0;
+  font-size: 14px; outline: none;
+}
+.add-form input:focus { border-color: #34d399; }
+.add-form input:last-of-type { max-width: 120px; }
+.add-form button {
+  padding: 10px 18px; background: #059669; border: none;
+  border-radius: 8px; color: #fff; font-size: 14px;
+  cursor: pointer; white-space: nowrap;
+}
+.add-form button:hover { background: #047857; }
+
+.stats { display: flex; gap: 12px; margin-bottom: 18px; }
+.stat-box { background: #0d3320; padding: 8px 14px; border-radius: 8px; font-size: 13px; }
+.stat-box b { color: #34d399; }
+
+.list { display: flex; flex-direction: column; gap: 8px; }
+.movie-card {
+  background: #0d3320; border-radius: 10px; padding: 12px 16px;
+  display: flex; align-items: center; gap: 12px;
+}
+.movie-card.watched { opacity: 0.5; }
+.movie-info { flex: 1; }
+.movie-title { font-size: 15px; font-weight: 500; }
+.movie-genre { font-size: 12px; color: #777; margin-top: 2px; }
+.movie-stars { font-size: 18px; color: #f5c518; cursor: pointer; user-select: none; }
+.movie-stars span:hover { transform: scale(1.2); display: inline-block; }
+
+.btn-icon {
+  width: 30px; height: 30px; border-radius: 6px;
+  border: 1px solid #1a4d33; background: none; color: #888;
+  font-size: 14px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+}
+.btn-icon:hover { border-color: #34d399; color: #34d399; }
+.btn-icon.watch-btn { color: #4ecca3; border-color: #4ecca3; }
+
+.empty-msg { text-align: center; color: #444; padding: 50px 20px; font-size: 15px; }
+.toast { padding: 8px 16px; border-radius: 8px; margin-bottom: 14px; font-size: 13px; }
+.toast-ok { background: #064e3b; color: #6ee7b7; }
+.toast-err { background: #3d0f1e; color: #fca5a5; }

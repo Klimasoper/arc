@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Clean Architecture — Movie Watchlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>🎬 Movie Watchlist</h1>
+    <p class="arch-label">Clean <span>Чистая архитектура</span></p>
+
+    <div class="layers">
+      <span>Entity</span> → <span>Use Case</span> → <span>Adapter</span> → <span>Framework</span>
+    </div>
+
+    <div id="message"></div>
+
+    <div class="add-form">
+      <input type="text" id="titleInput" placeholder="Название фильма...">
+      <input type="text" id="genreInput" placeholder="Жанр">
+      <button id="addBtn">+ Добавить</button>
+    </div>
+
+    <div class="stats" id="stats"></div>
+    <div class="list" id="movieList"></div>
+  </div>
+
+  <script src="entity.js"></script>
+  <script src="gateway.js"></script>
+  <script src="presenter.js"></script>
+  <script src="usecases.js"></script>
+  <script src="controller.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
